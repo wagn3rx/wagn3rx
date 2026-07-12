@@ -17,11 +17,11 @@ Estou sempre estudando e aplicando o que aprendo em projetos práticos. Vamos tr
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
 
-![wagn3rx 123](https://github-readme-stats.vercel.app/api?username=wagn3rx&show_icons=true&theme=transparent)
 
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=wagn3rx&layout=donut-vertical)](https://github.com/anuraghazra/github-readme-stats)
+
+
 
 ![](https://komarev.com/ghpvc/?username=your-github-usernamewagn3rx&style=pixel) 
 
