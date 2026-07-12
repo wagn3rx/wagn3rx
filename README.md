@@ -1,4 +1,3 @@
-
 Oi!👋 Sou um profissional em transição de carreira, trazendo uma bagagem de mais de 10 anos na gastronomia, onde atuei como Chef e sub-chef. A precisão, a gestão sob pressão e a resolução de problemas complexos que aprendi na cozinha agora são a base do meu trabalho no desenvolvimento de software.
 
 Minha curiosidade técnica vai além do código: gosto de entender como o hardware e o software se conectam, desde a manutenção que realizo nos meus próprios equipamentos até a lógica de programação. Atualmente, foco em construir interfaces funcionais e elegantes, transformando desafios técnicos em soluções práticas.
@@ -16,6 +15,8 @@ Estou sempre estudando e aplicando o que aprendo em projetos práticos. Vamos tr
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
 
+
+<img width="360" height="210" alt="languages" src="https://github.com/user-attachments/assets/2c70e687-9fb5-4609-994c-a1ec0d98569e" />
 
 
 
